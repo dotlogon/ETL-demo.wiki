@@ -1,6 +1,6 @@
 For more details , please refer the 
 
-README.docx file in Code session.
+**README ETL Workflow.docx** file in **Code** session.
 
 🛠️ The Ultimate PDI Workflow Build Guide (Step-by-Step, UI Focused)
 This transformation is built around three parallel streams: POS Sales (GBP), Online Sales (EUR), and Market Rates (Lookup), which are then combined and processed.
